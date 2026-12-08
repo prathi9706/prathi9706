@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Prathiksha Maharaja
 
-<!--
-**prathi9706/prathi9706** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year B.Tech student in Electronics and Communication Engineering (Data Science) at SRM Institute of Science and Technology, Chennai.
 
-Here are some ideas to get you started:
+I'm interested in digital VLSI and embedded systems, and I'm looking for internships in both.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Verilog · Icarus Verilog · GTKWave · Embedded C · Arduino · Python
+
+**Featured work**
+- Low-power pulse oximeter coprocessor (team project)
+- Hangman Lockbox on ATmega328P
+- Fashion-MNIST neural network
+
+**Currently:** practising Verilog, one module at a time.
